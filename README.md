@@ -25,6 +25,9 @@ Workers bindings, a working hostname allow-list and in-process API calls for Ang
 > [!NOTE]
 > This is an early 0.x release. Function names may still change before 1.0.0.
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## Why
 
 Cloudflare's Angular starter gets an app onto Workers, but four things break once it is real:
