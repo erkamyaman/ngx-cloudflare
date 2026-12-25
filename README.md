@@ -174,6 +174,10 @@ These ship with the package too, for cases the core flow does not cover:
 | Bindings during prerendering | Build-time rendering has no request to carry them. |
 | Typed helpers for queues and cron | `scheduled` and `queue` exports already work next to `fetch`; helpers would add types. |
 
+## Development credits
+
+The [Angular team](https://github.com/angular/skills) maintains the `angular-developer` and `angular-new-app` skills included in [`.agents/skills`](.agents/skills). They guide development in this repository. [The lockfile](skills-lock.json) records the source and checksum of each skill.
+
 ## Trademarks and licence
 
 MIT licensed, see [LICENSE](LICENSE).
