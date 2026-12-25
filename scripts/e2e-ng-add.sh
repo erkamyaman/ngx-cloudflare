@@ -47,7 +47,7 @@ case "$KIND" in
     CI=true npx -y "@angular/cli@$NG_VERSION" new app --ssr --style css --skip-git --defaults >/dev/null
     ;;
   cloudflare)
-    CI=true npx -y create-cloudflare@latest app --framework=angular --platform=workers \
+    CI=true npx -y create-cloudflare@2 app --framework=angular --platform=workers \
       --no-deploy --no-git --no-open >/dev/null
     ;;
   wrangler-setup)
